@@ -1,0 +1,65 @@
+{
+  "clusters": [
+    {
+      "label": "氪金深度过高",
+      "count": 4,
+      "ids": ["3", "8", "18", "28"],
+      "representative_quotes": [
+        "六百块抽不到 SSR，卸了",
+        "氪了一万血亏，再见",
+        "魔法石定价离谱"
+      ]
+    },
+    {
+      "label": "剧情偏离原作",
+      "count": 2,
+      "ids": ["4", "24"],
+      "representative_quotes": [
+        "小米改成那样真离谱",
+        "剧情改得面目全非"
+      ]
+    },
+    {
+      "label": "画风魔改争议",
+      "count": 1,
+      "ids": ["10"],
+      "representative_quotes": [
+        "终于学会做游戏了 [doge]"
+      ]
+    },
+    {
+      "label": "新老玩家平衡崩坏",
+      "count": 1,
+      "ids": ["12"],
+      "representative_quotes": [
+        "新玩家氪点钱就打过老玩家"
+      ]
+    },
+    {
+      "label": "服务器卡顿",
+      "count": 1,
+      "ids": ["16"],
+      "representative_quotes": [
+        "服务器太卡了根本没法玩"
+      ]
+    },
+    {
+      "label": "客服态度差",
+      "count": 1,
+      "ids": ["21"],
+      "representative_quotes": [
+        "客服回复像复读机，弃坑"
+      ]
+    },
+    {
+      "label": "宠物获取难度",
+      "count": 1,
+      "ids": ["26"],
+      "representative_quotes": [
+        "抽一只 SSR 难如登天"
+      ]
+    }
+  ],
+  "total_clustered": 11,
+  "uncategorized_count": 0
+}
